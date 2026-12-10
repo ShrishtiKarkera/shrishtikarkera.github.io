@@ -1,405 +1,351 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html xmlns="http://www.w3.org/1999/html">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-	<title>Shrishti Karkera</title>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<link rel="shortcut icon" ; href="images/title_logo.png" />
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shrishti Karkera</title>
+<meta name="description" content="Shrishti Karkera: AI and machine learning portfolio.">
+<meta name="theme-color" content="#f6f7fb">
+<script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem("theme")}catch(e){}d.dataset.theme=t||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.querySelector('meta[name=theme-color]').content=d.dataset.theme==="dark"?"#0c111b":"#f6f7fb"})()</script>
+<link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="images/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#f6f7fb;--surface:#fff;--ink:#101828;--muted:#5b6475;--line:#e3e6ee;--accent:#2f5bff;--accent-ink:#fff;--soft:#eaefff;--r:14px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c111b;--surface:#141b29;--ink:#eef1f7;--muted:#9aa4b8;--line:#243046;--accent:#7b9bff;--accent-ink:#0c111b;--soft:#1a2542;color-scheme:dark}}:root[data-theme=dark]{--bg:#0c111b;--surface:#141b29;--ink:#eef1f7;--muted:#9aa4b8;--line:#243046;--accent:#7b9bff;--accent-ink:#0c111b;--soft:#1a2542;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-weight:800;text-decoration:none;letter-spacing:-.01em}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav ul a{display:block;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:500;color:var(--muted);text-decoration:none;white-space:nowrap}
+nav ul a:hover{color:var(--ink);background:var(--soft)}
+.hero{padding:96px 0 72px}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:0 0 24px;max-width:12ch}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:56ch;margin:0 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--surface);transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-1px);border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);letter-spacing:-.025em;line-height:1.15;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 36px}
+.about{font-size:1.15rem;max-width:68ch;margin:0}
+.tl{position:relative;display:grid;gap:20px}
+.tl:before{content:"";position:absolute;left:23px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.job{position:relative;display:grid;grid-template-columns:48px 1fr;gap:20px}
+.logo{width:48px;height:48px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;position:relative;z-index:1}
+.logo img{width:100%;height:100%;object-fit:contain;padding:5px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.job h3{margin:0;font-size:1.1rem;letter-spacing:-.01em}
+.job h3 a{text-decoration:none}.job h3 a:hover{color:var(--accent)}
+.when{font-size:13px;color:var(--muted);margin:2px 0 12px;font-weight:500}
+.card h4{margin:14px 0 6px;font-size:.95rem}
+.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:.95rem}
+.card li{margin:5px 0}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.proj h3{margin:0 0 8px;font-size:1.05rem;letter-spacing:-.01em}
+.proj p{margin-bottom:12px}
+.proj .gh{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none}
+.proj .gh:hover{text-decoration:underline}
+.proj.wide{grid-column:1/-1}
+.skills{display:grid;gap:22px}
+.skills h3{font-size:.95rem;margin:0 0 10px;color:var(--muted);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:6px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:14px;font-weight:500}
+.pub{margin:0 0 18px}.pub:last-child{margin:0}
+.pub b{display:block;color:var(--ink)}.pub span{color:var(--muted);font-size:.95rem}
+.pub a{color:var(--accent);font-weight:600;font-size:14px;margin-left:6px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact h3{margin:0 0 8px;font-size:1rem}.contact p{margin:0 0 4px}
+.contact a{color:var(--accent);font-weight:500}
+.icons{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:640px){.hero{padding:64px 0 48px}.contact{grid-template-columns:1fr}.brand{display:none}.job{grid-template-columns:40px 1fr;gap:14px}.logo{width:40px;height:40px}.tl:before{left:19px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* AI theme */
+:root{--a2:#8b5cf6;--glow:rgba(47,91,255,.18)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--a2:#22d3ee;--glow:rgba(123,155,255,.18)}}:root[data-theme=dark]{--a2:#22d3ee;--glow:rgba(123,155,255,.18)}
+.hero .wrap{position:relative;z-index:1}
+.btn.primary{background:linear-gradient(100deg,var(--accent),var(--a2));border:0;box-shadow:0 10px 28px -10px var(--accent)}
+h2:after{content:"";display:block;width:44px;height:3px;border-radius:3px;margin-top:10px;background:linear-gradient(90deg,var(--accent),var(--a2))}
+.sub{margin-top:14px}
+.tl:before{background:linear-gradient(var(--accent),var(--a2) 60%,transparent)}
+.logo{box-shadow:0 0 0 4px var(--bg),0 0 0 5px color-mix(in srgb,var(--accent) 55%,transparent)}
+.card{transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line));box-shadow:0 14px 40px -18px var(--accent)}
+.proj{position:relative;overflow:hidden}
+.proj:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent),var(--a2));opacity:0;transition:opacity .2s}
+.proj:hover:before{opacity:1}
+.chips span:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:linear-gradient(var(--accent),var(--a2));margin-right:8px;vertical-align:middle}
+@media(prefers-reduced-motion:reduce){.card,.proj:before{transition:none}}
+/* Next-token hero */
+.hero h1{font-size:clamp(2.6rem,9vw,6rem);max-width:none;margin:0 0 44px;line-height:1.05;display:flex;flex-wrap:wrap;align-items:flex-end}
+.t{position:relative;display:inline-block;margin-right:.04em;border-bottom:4px solid color-mix(in srgb,var(--accent) calc(var(--p)*100%),var(--line));cursor:default;animation:pop .25s ease-out}
+.t.sp{margin-left:.26em}
+.t small{position:absolute;left:0;top:calc(100% + 8px);font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:0;color:var(--muted)}
+.cands{min-height:112px;max-width:300px;margin:0 0 28px;font-size:13px;opacity:0;transition:opacity .2s}
+.cands.on{opacity:1}.lab{color:var(--muted);margin-bottom:6px;font-size:12px}
+.row{display:grid;grid-template-columns:70px 1fr 32px;gap:10px;align-items:center;padding:2px 0;color:var(--muted)}
+.row i{height:6px;border-radius:4px;background:var(--line)}
+.row.top{color:var(--ink);font-weight:600}.row.top i{background:linear-gradient(90deg,var(--accent),var(--a2))}
+.row b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.pre{opacity:0;transform:translateY(8px)}.hero p,.hero .btns{transition:opacity .6s,transform .6s}
+@keyframes pop{from{opacity:0;transform:translateY(.15em)}}
+@media(prefers-reduced-motion:reduce){.t{animation:none}.hero p,.hero .btns,.cands{transition:none}}
+/* Theme toggle */
+nav .wrap{gap:12px}
+.theme{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+.theme:hover{border-color:var(--accent)}.theme:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.theme svg{width:18px;height:18px}.theme .sun{display:none}
+[data-theme=dark] .theme .sun{display:block}[data-theme=dark] .theme .moon{display:none}
+/* Mandelbrot background */
+#mb{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:0;transition:opacity 3s ease}
+html.ready #mb{opacity:.13}html[data-theme=dark].ready #mb{opacity:.2}
+@media(prefers-reduced-motion:reduce){#mb{transition:none}}
+.logo.mono{font-weight:800;font-size:15px;letter-spacing:-.02em;color:var(--accent);background:var(--surface)}
+/* Experience / Education switch */
+.seg{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;padding:4px;margin:0 0 28px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.seg button{position:relative;z-index:1;border:0;background:none;color:var(--muted);font-family:inherit;font-size:14px;font-weight:600;padding:8px 24px;border-radius:999px;cursor:pointer;transition:color .2s}
+.seg button[aria-selected=true]{color:var(--accent-ink)}
+.seg button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.seg .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:linear-gradient(100deg,var(--accent),var(--a2));transition:transform .25s ease}
+.seg[data-i="1"] .pill{transform:translateX(100%)}
+.tl[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.seg .pill,.seg button{transition:none}}
+.logo.full img{padding:0;object-fit:cover}
+/* Projects: sheets cut to the Lichtenberg ratio, 1 : sqrt(2) (A-series paper) */
+#projects .grid{grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px;align-items:start}
+#projects .proj{display:flex;flex-direction:column;aspect-ratio:1/1.4142;padding:24px 22px;border-radius:6px}
+#projects .proj.wide{grid-column:span 2;aspect-ratio:1.4142/1}
+#projects .proj h3{font-size:1.05rem}
+#projects .proj p{font-size:.9rem;line-height:1.55;margin:0 0 12px}
+#projects .proj .gh{margin-top:auto}
+#projects .proj:after{content:"";position:absolute;top:0;right:0;width:28px;height:28px;background:linear-gradient(225deg,var(--bg) 50%,var(--soft) 50%)}
+@media(max-width:640px){#projects .proj.wide{grid-column:auto;aspect-ratio:1/1.4142}}
+/* Projects: zoomable A-series tiling (each half keeps the 1 : sqrt2 ratio) */
+.zv{display:none;position:relative;aspect-ratio:1.4142/1;overflow:hidden;border-radius:6px;background:color-mix(in srgb,var(--surface) 35%,transparent)}
+@media(min-width:700px){#projects.has-zv .grid{display:none}#projects.has-zv .zv{display:block}}
+.world{position:absolute;left:0;top:0;width:1000px;height:707.1px;transform-origin:0 0}
+.zv.on .world{transition:transform 1.2s cubic-bezier(.65,0,.3,1)}
+.tile{position:absolute;box-sizing:border-box;display:flex;overflow:hidden;border-style:solid;border-color:color-mix(in srgb,var(--accent) 75%,transparent);transition:background .6s}
+.tile.rev{background:var(--surface)}
+.tile .c{display:flex;flex-direction:column;width:100%;opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
+.tile.rev .c{opacity:1;visibility:visible;transition:opacity .7s .5s}
+.tile h3{margin:0 0 .5em;font-size:calc(var(--m)*.052px);line-height:1.15;letter-spacing:-.01em}
+.tile p{margin:0;font-size:calc(var(--m)*.034px);line-height:1.5;color:var(--muted)}
+.tile .gh{margin-top:auto;padding-top:.8em;font-size:calc(var(--m)*.034px);font-weight:600;color:var(--accent);text-decoration:none}
+.hit{position:absolute;display:flex;align-items:center;justify-content:center;border:0;background:transparent;color:var(--accent);font-family:inherit;font-weight:600;font-size:calc(var(--m)*.07px);cursor:zoom-in}
+.hit:hover{background:color-mix(in srgb,var(--accent) 9%,transparent)}.hit[hidden]{display:none}
+.hit:focus-visible,.zo:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.zo{position:absolute;z-index:2;top:12px;left:12px;padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 13px inherit;font-family:inherit;cursor:zoom-out}
+.zo[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.zv.on .world,.tile,.tile .c{transition:none}}
+/* Hero portrait */
+.hero-grid{display:grid;grid-template-columns:1fr minmax(220px,300px);gap:64px;align-items:center}
+.hero .hero-text h1{font-size:clamp(2.4rem,6vw,4.8rem)}
+.me{margin:0;aspect-ratio:1/1.4142;border-radius:6px;overflow:hidden;outline:2px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:8px;background:var(--surface)}
+.me img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:36px}.me{order:-1;width:132px;outline-offset:6px;margin-left:6px}}
+</style>
 </head>
-<body class="is-preload">
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#top">Shrishti Karkera</a>
+<ul>
+<li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#research">Research</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Get in touch</a></li>
+</ul><button class="theme" id="theme" type="button" aria-label="Switch between light and dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></nav>
 
-<!-- Wrapper -->
-<div id="wrapper">
+<header class="hero" id="top"><div class="wrap hero-grid"><div class="hero-text">
+<h1 aria-label="Hi, I’m Shrishti"><span id="tok" aria-hidden="true">Hi, I’m Shrishti</span></h1>
+<div class="cands" id="cands" aria-hidden="true"></div>
+<p>Welcome to my portfolio. This website reflects my enthusiasm for Artificial Intelligence and my momentum within the field.</p>
+<div class="btns">
+<a class="btn primary" href="#experience">Continue</a>
+<a class="btn" href="https://www.linkedin.com/in/shrishti-karkera/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://www.github.com/ShrishtiKarkera/" target="_blank" rel="noopener">GitHub</a>
+</div></div><figure class="me"><img src="images/profile.jpg" alt="Shrishti Karkera" width="480" height="679"></figure></div></header>
 
-	<!-- Intro -->
-	<div id="intro">
-		<h1>Hi, I'm Shrishti</h1>
-		<p>Welcome to my portfolio.<br />
-			This website reflects my enthusiasm for Artificial Intelligence and my momentum within the field.</p>
-		<ul class="actions">
-			<li><a href="#main" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-		</ul>
-	</div>
+<main>
+<section id="about"><div class="wrap">
+<h2>About me</h2><p class="sub">&nbsp;</p>
+<p class="about">I am a Senior Machine Learning Engineer specializing in agentic AI systems, multimodal information extraction, post-training alignment (SFT, DPO, RLHF), and production retrieval architectures. Currently at Trulogik, I build low-latency, high-accuracy AI pipelines; from multi-stage retrievers and VLM-driven document parsing to reward-guided agentic workflows that deliver measurable business and operational impact at scale. Previously, I worked as a Cloud and AI Field Engineer at Canonical on Kubeflow and GPU-accelerated inference platforms, and as an ML Engineer at Quantiphi building real-time computer vision and anomaly detection systems. I hold an MS in Computer Science (NLP specialization) from the University at Buffalo and graduated as Valedictorian in Information Technology from the University of Mumbai.</p>
+</div></section>
 
-	<!-- Header -->
-<!--	<header id="header">-->
-<!--		<a href="index.html" class="logo">Scroll Up</a>-->
-<!--	</header>-->
+<section id="experience"><div class="wrap">
+<h2>Education and Work Experience</h2>
+<p class="sub">Journey through a diverse spectrum of educational pursuits and professional experiences</p>
+<div class="seg" id="seg" data-i="0" role="tablist" aria-label="Show experience or education"><span class="pill"></span><button type="button" role="tab" id="t0" aria-selected="true" aria-controls="p0">Experience</button><button type="button" role="tab" id="t1" aria-selected="false" aria-controls="p1" tabindex="-1">Education</button></div>
+<div class="tl" id="p0" role="tabpanel" aria-labelledby="t0">
+<div class="job"><div class="logo"><img src="images/logo-trulogik.png" alt="Trulogik"></div><div class="card">
+<h3>Senior Machine Learning Engineer, Trulogik Inc</h3><div class="when">Oct 2025 – Present</div>
+<p>Azure AI Search, SFT, FastEmbed, LangGraph, LangChain, MLflow, GEPA, RLHF, RAG</p>
+<h4>Rx Inspector Utility Management</h4>
+<ul>
+<li>Productionized a prior authorization audit system using an agentic harness with deterministic orchestration, reducing audit latency by 96% and saving over $12M annually</li>
+<li>RxExtract: Architected a multi-modal document ingestion pipeline combining bounding polygons extracted by Azure AI Document Intelligence with a VLM to reconstruct complex tabular data, achieving a 0.91 TEDS score</li>
+<li>RxRetrieve: Engineered a 2-stage retriever to reconstruct longitudinal clinical histories from chart notes, optimizing RRF-based retrieval with a cross-encoder re-ranker achieving 94% Recall@50 and a 28% NDCG@10 lift over a single stage baseline</li>
+<li>RxDelta: Spearheaded a VLM-powered agentic pipeline utilizing SFT and DPO-based alignment to fine-tune, and normalize complex medical policies into schema-validated rulesets, achieving 99% coverage and 98% decision accuracy across 400+ policies</li>
+<li>Deployed a post-hoc reward-driven agentic loop to automatically detect, parse, and diff coverage alignment with reranking, and semantic diffing to generate change logs, reducing review effort from ~20 to ~3 hours per policy</li>
+</ul></div></div>
 
-	<!-- Nav -->
-	<nav id="nav">
-		<ul class="links">
-			<li class="active"><a href="index.html">Portfolio</a></li>
-			<li><a href="#experience">Experience</a></li>
-			<li><a href="#research">Research</a></li>
-			<li><a href="#projects">Projects</a></li>
-			<li><a href="contact.html">Get in touch</a></li>
-<!--			<li><a href="elements.html">Elements Reference</a></li>-->
-		</ul>
-		<ul class="icons alt">
-			<li><a href="https://www.linkedin.com/in/shrishti-karkera/"; target="_blank"; class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
-			<li><a href="https://www.github.com/ShrishtiKarkera/"; target="_blank"; class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-		</ul>
-	</nav>
+<div class="job"><div class="logo"><img src="images/logo-canonical.png" alt="Canonical"></div><div class="card">
+<h3><a href="https://canonical.com">Cloud and AI Field Engineer, Canonical USA Inc</a></h3><div class="when">May 2024 – Sep 2025</div>
+<h4 style="margin-top:0">Open Source contributions - Kubeflow, Microk8s, COS</h4>
+<ul>
+<li>Built an intelligent immersive platform on Kubeflow executing VAD, embedding-based speaker diarization, and NVIDIA NIMs-accelerated Mistral generation for low-latency summarization, exporting cloud-synced actionable insights while achieving 96% transcription accuracy and a 90% diarization score.</li>
+<li>Pioneered an NDVI/EVI-based spatiotemporal remote sensing pipeline using Sentinel-2 multispectral imagery, extracting vegetation indices and temporal phenology features to classify tree species over 50K square kms of forested regions using Temporal Fusion / Swin Transformers and deep learning based sequence architecture</li>
+</ul></div></div>
 
-	<!-- Main -->
-	<div id="main">
+<div class="job"><div class="logo"><img src="images/logo-thrivent.png" alt="Thrivent"></div><div class="card">
+<h3><a href="https://www.thrivent.com">Machine Learning Intern, Thrivent</a></h3><div class="when">May 2023 – Aug 2023</div>
+<ul>
+<li>Created document summarization and information retrieval services tailored to query medical documents with ChromaDB and LangChain using Dolly 2.0 12b with an average BERTScore of 0.93</li>
+<li>Built model scoring scripts for generating data-drift and concept-drift statistics to monitor mutual fund propensity using DataBricks and orchestrated it with AWS managed Airflow to reduce potential financial losses by preventing erroneous model</li>
+<li>Operationalized the monitoring framework in production using Bamboo, Airflow and Bitbucket, ensuring seamless deployment and integration within the existing system which also notifies stakeholders about mis-classification and performance issues</li>
+</ul></div></div>
 
-		<!-- Post -->
-		<section class="post">
+<div class="job"><div class="logo"><img src="images/logo-quantiphi.png" alt="Quantiphi"></div><div class="card">
+<h3><a href="https://www.quantiphi.com">Machine Learning Engineer, Quantiphi</a></h3><div class="when">Feb 2021 – Jun 2022</div>
+<h4 style="margin-top:0">Unified Ride Safety System with IVA (Intelligent Video Analytics) framework</h4>
+<ul>
+<li>Engineered BYTEtrack based real time object detection and tracking system to track riders’ actions at adventure park rides to enhance safety with a precision rate of 0.9534 and mitigate the risk of injuries</li>
+<li>Developed Flask APIs to execute real-time inferences using NVIDIA TensorRT and store the annotated images in Redis DB</li>
+<li>Utilized Vertex AI for model tracking and operationalised a 60-70% reusable platform architecture with modular components</li>
+</ul>
+<h4>Network Auto-Fault Management System</h4>
+<ul>
+<li>Devised network anomaly detection system using XGBoost algorithm to diagnose 26 specific cyber attacks</li>
+<li>Explored on-site benchmarked network dataset and experimented with different bagging and boosting algorithms like Random Forest and XGBoost comprehensively and achieved 5.3% improved recall score of 0.976</li>
+<li>Mitigated the risk of downtime and data loss by streamlining real time alerts on-premise to responsible stakeholders</li>
+</ul></div></div>
+</div>
+<div class="tl" id="p1" role="tabpanel" aria-labelledby="t1" hidden>
+<div class="job"><div class="logo full"><img src="images/logo-ub.png" alt="University at Buffalo"></div><div class="card">
+<h3><a href="https://www.buffalo.edu/">University at Buffalo, The State University of New York</a></h3><div class="when">Aug 2022 – Dec 2023</div>
+<h4 style="margin-top:0">Masters in Computer Science and Engineering</h4>
+<p>Relevant coursework - Natural Language Processing, Computational Linguistics, Analysis of Algorithms, Machine Learning, Distributed Systems, Operating Systems</p>
+</div></div>
 
-			<!-- Text stuff -->
+<div class="job"><div class="logo full"><img src="images/logo-mumbai.png" alt="University of Mumbai"></div><div class="card">
+<h3><a href="https://mu.ac.in/">University of Mumbai</a></h3><div class="when">Jun 2017 – Jun 2021</div>
+<h4 style="margin-top:0">Bachelors in Computer Science</h4>
+<p>Relevant coursework - Data Structure and Algorithms, Database Systems, Data Mining and statistics, Applied Mathematics, Advance Database and Distributed Systems, Big Data, Computer Graphics</p>
+</div></div>
+</div></div></section>
 
-			<h2>About me</h2>
-			<p><span class="image left"><img src="images/white_new.png" alt="" /></span>
-			<div class="box">
-				<p style="font-style: italic;">I recently graduated with my Masters in Computer Science and focus in Artificial Intelligence, encompassing a broad spectrum of relevant courses such as Natural Language Processing, Computational Linguistics, Machine Learning, Distributed Systems, Operating Systems, and Analysis of Algorithms. Exposure to Machine Learning and Computer Vision during my undergraduate years prompted me to delve into the field further. Subsequently, I dedicated 1.5 years post-Bachelors to gaining practical experience in these areas as a Machine Learning Engineer.</p>
-			</div>
-			</p>
-			<hr />
+<section id="projects"><div class="wrap">
+<h2>Projects</h2><p class="sub">An art gallery of innovation and creativity</p>
+<div class="grid">
+<article class="card proj wide"><h3>Falcon 40B fine tuned with Q-LORA</h3><p>Fine Tuned Falcon 40 B with the help of Quanitized LORA using domain-specific psychographic data focused on human psychology to evaluate its adaptability and efficacy within specialized areas of study. Utilized the state-of-the-art RAG method to enhance its functionality further, incorporating LangChain and FAISS as the vector store. Effectively administered computational assets, such as a sole A100 80GB GPU on Runpod, to facilitate these advancements, demonstrating proficiency in maximizing hardware for improving models.</p></article>
+<article class="card proj"><h3>Multipdf RAGbot with MistralAI 7B</h3><p>Developed a RAGbot capable of querying numerous documents through a file upload functionality integrated into the UI via Streamlit. The utilized language model was Mistral AI 7B, operating on a CPU, while employing SentenceTransformers to embed segmented texts from various documents, resulting in an efficient process for retrieving responses. The RAGbot achieved an impressive BERTScore of 0.96 despite being a sharded model, operating on an M2 chip with 16 GB RAM.</p><a class="gh" href="https://github.com/ShrishtiKarkera/MistralAI-multipdf-RAGBOT" target="_blank" rel="noopener">GitHub</a></article>
+<article class="card proj"><h3>Github Q&amp;A using Retrieval Augmented Generation (RAG)</h3><p>Created a LangChain RAG using GPT 4 as the LLM to query github docs which can be used as a chatbot for any set of documents. This can also be integrated with any application to build rich, interactive AI applications that use data as a source.</p><a class="gh" href="https://github.com/ShrishtiKarkera/LangChain_RAG/tree/main" target="_blank" rel="noopener">GitHub</a></article>
+<article class="card proj"><h3>Programming massively parallel systems</h3><p>Implemented parallel algorithm in Python and MPI to solve the Knapsack algorithm, leveraging parallel processing with distributed memory for performance gains over sequential code execution.</p><a class="gh" href="https://github.com/ShrishtiKarkera/Programming-Massively-Parallel-Systems" target="_blank" rel="noopener">GitHub</a></article>
+<article class="card proj"><h3>Hallucination Free Dialogue Generation</h3><p>Designed 2 stage Faithful Dialogue Generator with a hallucination critic using BiLSTM models as Siamese network and T5 model as an Initial Response Generator (IRG) and Faithful Response Editor (FRE).</p><a class="gh" href="https://github.com/TheJaeLal/NLP_Hallucination" target="_blank" rel="noopener">GitHub</a></article>
+<article class="card proj"><h3>Pintos Operating Systems</h3><p>Incorporated priority scheduling, alarm clocks, and interrupt handling on the Pintos skeleton. Enabled argument passing and system calls to execute user programs. Implemented fundamental file system operations with virtual memory.</p><a class="gh" href="https://github.com/CSE-421-521/f22-pa2_userthreads" target="_blank" rel="noopener">GitHub</a></article>
+<article class="card proj"><h3>Distributed Systems Algorithms</h3><p>Implemented distributed Map Reduce Algorithm (both sequential and parallel), Chandy Lamport distributed snapshot algorithm, Raft Consensus Algorithm utilizing GoLang.</p><a class="gh" href="https://github.com/Distributed-Systems-at-Buffalo/labs-fall22-ShrishtiKarkera" target="_blank" rel="noopener">GitHub</a></article>
+</div></div></section>
 
-<!--			<h2>Education and Work Experience</h2>-->
-<!--			<header>-->
-<!--				<p><span class="image left"><a href="https://www.buffalo.edu/"; target="_blank"><img src="images/ub_logo.png" alt="" /></a></span>-->
-<!--				<h3>University at Buffalo, State University of New York</h3> Master of Science, Computer Science and Engineering  [Aug, 2022 - Dec, 2023]</p>-->
-<!--				<hr />-->
-<!--				<p><span class="image left"><a href="https://mu.ac.in/"; target="_blank"> <img src="images/um_logo.jpg" alt="" /></a></span>-->
-<!--				<h3>University of Mumbai</h3> Bachelor in Engineering, Information Technology  [Jun, 2017 - Jun, 2021]</p>-->
-<!--			</header>-->
-<!--			<br />-->
-<!--			<hr />-->
-			<div id="experience"> </div>
-			<h2>Education and Work Experience<pre>Journey through a diverse spectrum of educational pursuits and professional experiences</pre></h2>
-<!--			<p><span class="image left"><a href="https://www.thrivent.com/"; target="_blank"><img src="images/thrivent_half.jpeg"></a></span><h3>Associate Data Engineer Intern, Thrivent</h3>-->
-<!--			<ul>-->
-<!--				<li style="font-size: small;mso-char-indent-size: 0">Querying and Summarization with LangChain - Created Document Summarization and Information Retrieval services tailored to handle patients’ medical history with a BERTScore of 0.93 and 0.92, respectively, and deployed the LangChain pipeline with MLFlow</li>-->
-<!--				<li style="font-size: small;mso-char-indent-size: 0">Statistical Data-Pipeline using Airflow - Built model scoring scripts and orchestrated a data-pipeline to generate Basedata and Data-drift statistics for Propensity to Buy (PTB) models using DataBricks and orchestrated the pipeline with AWS managed Airflow</li>-->
-<!--			</ul></p>-->
-<!--			<p><span class="image left"><a href="https://www.quantiphi.com/"; target="_blank"><img src="images/quantiphi_half.png"></a></span><h3>Machine Learning Engineer, Quantiphi</h3>-->
-<!--			<ul>-->
-<!--				<li style="font-size: small;mso-char-indent-size: 0">I engaged in designing a Deep Learning based solution for Network Auto Fault Intrusion Detection and increased the recall score by 5.3% (0.9990) to diagnose cyber attacks. By experimenting with bagging and boosting algorithms like Random Forest, XGBoost and more, I was able to orchestrate and deploy the model using Docker.</li>-->
-<!--				<li style="font-size: small;mso-char-indent-size: 0">I also worked with Unified Object Detection and Tracking utilizing IVA framework by engineering an MLOps pipeline in integration with MLFlow and GCP Vertex AI for object detection and tracking use cases like number plate recognition and face mask detection leveraging different flavors of YOLO, FairMOT, and BYTEtrack.</li>-->
-<!--			</ul></p>-->
-			<blockquote>
-			</blockquote>
-			<h3 style="color: darkred"> <a href="https://www.thrivent.com">Machine Learning Intern, Thrivent</a><pre>[May, 2023 - Aug, 2023]</pre></h3>
-			<blockquote>
-				<ul>
-					<li style="font-size: small;mso-char-indent-size: 0">Created document summarization and information retrieval services tailored to query medical documents with ChromaDB and LangChain using Dolly 2.0 12b with an average BERTScore of 0.93</li>
-					<li style="font-size: small;mso-char-indent-size: 0">Built model scoring scripts for generating data-drift and concept-drift statistics to monitor mutual fund propensity using DataBricks and orchestrated it with AWS managed Airflow to reduce potential financial losses by preventing erroneous model</li>
-					<li style="font-size: small;mso-char-indent-size: 0">Operationalized the monitoring framework in production using Bamboo, Airflow and Bitbucket, ensuring seamless deployment and integration within the existing system which also notifies stakeholders about mis-classification and performance issues</li>
-				</ul>
-				</blockquote>
+<section id="research"><div class="wrap">
+<h2>Research Work</h2><p class="sub">Unraveling the intricate realm of Machine Learning and AI</p>
+<div class="grid">
+<article class="card proj"><h3>Supervised Research, University at Buffalo</h3><p>My past Machine Learning experience got me research work in the University and I actively participated in research under the supervision of <a href="https://www.xlab-ub.com/" target="_blank" rel="noopener" style="color:var(--accent)">Dr. Jinjun Xiong</a>. Throughout this engagement, I explored the correlation between the efficacy of object detection and tracking models and the resolution of the microcontroller camera and its processing. I primarily dealt with TinyML models, including YOLObile and FOMO.</p></article>
+<article class="card proj"><h3>Temporal Analysis and Prediction using Machine Learning and remote sensing, University of Mumbai</h3><p>Using images extracted from Google Earth Engine using ArcMap, water quality parameters such as COD, BOD, and 4 more were isolated by applying various bandwidth filters. The gathered data was then scrutinized across 13 predetermined geographical regions, and by discerning patterns, predictions regarding water quality were formulated. Additionally, recommendations for enhancing water quality were proposed based on the analysis.</p></article>
+</div></div></section>
 
-			<h3 style="color: darkblue"> <a href="https://www.buffalo.edu/">University at Buffalo, The State University of New York</a><pre>[Aug, 2022 - Dec, 2023]</pre></h3>
-			<blockquote>
-				<h4>Masters in Computer Science and Engineering</h4>
-				<p style="font-size: smaller">Relevant coursework - Natural Language Processing, Computational Linguistics, Analysis of Algorithms, Machine Learning, Distributed Systems, Operating Systems</p>
-			</blockquote>
-			<h3 style="color: lightseagreen"><a href="https://www.quantiphi.com">Machine Learning Engineer, Quantiphi</a><pre>[Feb, 2021 - Jun, 2022]</pre></h3>
-			<blockquote>
-				<h4>Unified Ride Safety System with IVA (Intelligent Video Analytics) framework</h4>
-				<ul>
-					<li style="font-size: small;mso-char-indent-size: 0">Engineered BYTEtrack based real time object detection and tracking system to track riders’ actions at adventure park rides to enhance safety with a precision rate of 0.9534 and mitigate the risk of injuries</li>
-					<li style="font-size: small;mso-char-indent-size: 0">Developed Flask APIs to execute real-time inferences using NVIDIA TensorRT and store the annotated images in Redis DB</li>
-					<li style="font-size: small;mso-char-indent-size: 0">Utilized Vertex AI for model tracking and operationalised a 60-70% reusable platform architecture with modular components </li>
-				</ul>
-				<h4>Network Auto-Fault Management System</h4>
-				<li style="font-size: small;mso-char-indent-size: 0">Devised network anomaly detection system using XGBoost algorithm to diagnose 26 specific cyber attacks </li>
-				<li style="font-size: small;mso-char-indent-size: 0">Explored on-site benchmarked network dataset and experimented with different bagging and boosting algorithms like Random Forest and XGBoost comprehensively and achieved 5.3% improved recall score of 0.976</li>
-				<li style="font-size: small;mso-char-indent-size: 0">Mitigated the risk of downtime and data loss by streamlining real time alerts on-premise to responsible stakeholders</li>
-			</blockquote>
-			<h3 style="color: indianred"><a href="https://mu.ac.in/">University of Mumbai</a><pre>[Jun, 2017 - Jun, 2021]</pre></h3>
-			<blockquote>
-				<h4>Bachelors in Computer Science</h4>
-				<p style="font-size: smaller">Relevant coursework - Data Structure and Algorithms, Database Systems, Data Mining and statistics, Applied Mathematics, Advance Database and Distributed Systems, Big Data, Computer Graphics</p>
-			</blockquote>
-			<hr/>
+<section id="skills"><div class="wrap">
+<h2>Skills</h2><p class="sub">My current tech-suite</p>
+<div class="skills">
+<div><h3>Programming Languages</h3><div class="chips"><span>Python</span><span>Java</span><span>SQL</span><span>C</span><span>Go</span><span>Octave</span><span>R</span><span>Prologue</span><span>HTML</span></div></div>
+<div><h3>Frameworks</h3><div class="chips"><span>Pyspark</span><span>TensorFlow</span><span>Keras</span><span>PyTorch</span><span>LangChain</span><span>Databricks</span><span>GCP Vertex AI</span><span>Amazon SageMaker</span><span>Airflow</span></div></div>
+<div><h3>Other</h3><div class="chips"><span>PyCharm</span><span>Github</span><span>Bitbucket</span><span>Bamboo</span><span>OpenAI</span><span>Docker</span><span>Jenkins</span></div></div>
+</div></div></section>
 
+<section id="publications"><div class="wrap">
+<h2>Paper Publications</h2><p class="sub">&nbsp;</p>
+<div class="card">
+<p class="pub"><b>Temporal Analysis and Prediction of Mithi River using Remote Sensing and Machine Learning</b><span>Conference - ICCSDF, 2021</span><a href="https://link.springer.com/chapter/10.1007/978-981-16-3961-6_41" target="_blank" rel="noopener">Abstract</a></p>
+<p class="pub"><b>Evaluation and Transformation Analysis of the Mithi River</b><span>Conference - IEEE-CCGE, 2021</span><a href="https://link.springer.com/chapter/10.1007/978-981-16-3961-6_41" target="_blank" rel="noopener">Abstract</a></p>
+</div>
+<h2 style="margin-top:48px">Resume</h2><p class="sub">&nbsp;</p>
+<div class="btns">
+<a class="btn primary" href="Shrishti_Karkera_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+<a class="btn" href="Shrishti_Karkera_Resume.pdf" download="Shrishti_Karkera_Resume.pdf">Download Resume</a>
+</div></div></section>
 
-			<div id="projects"> </div>
-			<h2>Projects<pre>An art gallery of innovation and creativity</pre></h2>
-			<header>
-				<h3>Falcon 40B fine tuned with Q-LORA</h3>
-					<p>Fine Tuned Falcon 40 B with the help of Quanitized LORA using domain-specific psychographic data focused on human psychology to evaluate its adaptability and efficacy within specialized areas of study. Utilized the state-of-the-art RAG method to enhance its functionality further, incorporating LangChain and FAISS as the vector store. Effectively administered computational assets, such as a sole A100 80GB GPU on Runpod, to facilitate these advancements, demonstrating proficiency in maximizing hardware for improving models.</p>
-			<h3>Multipdf RAGbot with MistralAI 7B </h3>
-				<p>Developed a RAGbot capable of querying numerous documents through a file upload functionality integrated into the UI via Streamlit
-					The utilized language model was Mistral AI 7B, operating on a CPU, while employing SentenceTransformers to embed segmented texts from various documents, resulting in an efficient process for retrieving responses
-					The RAGbot achieved an impressive BERTScore of 0.96 despite being a sharded model, operating on an M2 chip with 16 GB RAM. <a href="https://github.com/ShrishtiKarkera/MistralAI-multipdf-RAGBOT"; target="_blank"; style="color: darkblue">(github)</a>
-				</p>
-				<h3>Github Q&A using Retrieval Augmented Generation (RAG)</h3>
-				<p>Created a LangChain RAG using GPT 4 as the LLM to query github docs which can be used as a chatbot for any set of documents. This can also be integrated with any application to build rich, interactive AI applications that use data as a source <a href="https://github.com/ShrishtiKarkera/LangChain_RAG/tree/main"; target="_blank"; style="color: darkblue">(Github)</a></p>
-			<h3>Programming massively parallel systems</h3>
-				<p>Implemented parallel algorithm in Python and MPI to solve the Knapsack algorithm, leveraging parallel processing with distributed memory for performance gains over sequential code execution <a href="https://github.com/ShrishtiKarkera/Programming-Massively-Parallel-Systems"; target="_blank"; style="color: darkblue">(github)</a> </p>
-			<h3>Hallucination Free Dialogue Generation</h3>
-				<p>Designed 2 stage Faithful Dialogue Generator with a hallucination critic using BiLSTM models as Siamese network and T5 model as an Initial Response Generator (IRG) and Faithful Response Editor (FRE) <a href="https://github.com/TheJaeLal/NLP_Hallucination"; target="_blank"; style="color: darkblue">(github)</a> </p>
-			<h3>Pintos Operating Systems</h3>
-				<p>Incorporated priority scheduling, alarm clocks, and interrupt handling on the Pintos skeleton. Enabled argument passing and system calls to execute user programs. Implemented fundamental file system operations with virtual memory <a href="https://github.com/CSE-421-521/f22-pa2_userthreads"; target="_blank"; style="color: darkblue" ">(github)</a> </p>
-			<h3>Distributed Systems Algorithms</h3>
-				<p>Implemented distributed Map Reduce Algorithm (both sequential and parallel), Chandy Lamport distributed snapshot algorithm, Raft Consensus Algorithm utilizing GoLang <a href="https://github.com/Distributed-Systems-at-Buffalo/labs-fall22-ShrishtiKarkera"; target="_blank"; style="color: darkblue">(github)</a> </p>
-			</header>
-			<hr />
+<section id="contact"><div class="wrap">
+<h2>Contact me</h2><p class="sub">&nbsp;</p>
+<div class="contact">
+<div class="card"><h3>Email</h3><p><a href="mailto:shrishtilkarkera@gmail.com">shrishtilkarkera@gmail.com</a></p></div>
+<div class="card"><h3>Social</h3><div class="icons"><a class="btn" href="https://www.linkedin.com/in/shrishti-karkera/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://www.github.com/ShrishtiKarkera/" target="_blank" rel="noopener">GitHub</a></div></div>
+</div></div></section>
+</main>
 
-			<div id="research"> </div>
-			<h2>Research Work <pre>Unraveling the intricate realm of Machine Learning and AI</pre></h2>
-			<header>
-			<h3>Supervised Research, University at Buffalo</h3>
-			<p style="font-size: medium; mso-char-indent-size: 0">My past Machine Learning experience got me research work in the University and I actively participated in research under the supervision of <a href="https://www.xlab-ub.com/"; target="_blank";style="color: #717981"> Dr. Jinjun Xiong</a>. Throughout this engagement, I explored the correlation between the efficacy of object detection and tracking models and the resolution of the microcontroller camera and its processing. I primarily dealt with TinyML models, including YOLObile and FOMO.</p>
-			<h3>Temporal Analysis and Prediction using Machine Learning and remote sensing, University of Mumbai</h3>
-			<p style="font-size: medium">Using images extracted from Google Earth Engine using ArcMap, water quality parameters such as COD, BOD, and 4 more were isolated by applying various bandwidth filters. The gathered data was then scrutinized across 13 predetermined geographical regions, and by discerning patterns, predictions regarding water quality were formulated. Additionally, recommendations for enhancing water quality were proposed based on the analysis.</p>
-			</header>
-			<hr />
-			<h2>Skills <pre>My current tech-suite</pre></h2>
-			<header>
-			<h3>Programming Languages</h3>
-				<ul class="actions">
-					<li><a href="" class="button" onclick="return false">Python</a></li>
-					<li><a href="" class="button" onclick="return false">Java</a></li>
-					<li><a href="" class="button" onclick="return false">SQL</a></li>
-					<li><a href="" class="button" onclick="return false">C</a></li>
-					<li><a href="" class="button" onclick="return false">Go</a></li>
-				</ul>
-				<ul class="actions">
-					<li><a href="" class="button" onclick="return false">Octave</a></li>
-					<li><a href="" class="button" onclick="return false">R</a></li>
-					<li><a href="" class="button" onclick="return false">Prologue</a></li>
-					<li><a href="" class="button" onclick="return false">HTML</a></li>
-				</ul>
-			<h3>Frameworks</h3>
-				<ul class="actions">
-					<li><a href="" class="button" onclick="return false">Pyspark</a></li>
-					<li><a href="" class="button" onclick="return false">TensorFlow</a></li>
-					<li><a href="" class="button" onclick="return false">Keras</a></li>
-					<li><a href="" class="button" onclick="return false">PyTorch</a></li>
-					<li><a href="" class="button" onclick="return false">LangChain</a></li>
-				</ul>
-				<ul class="actions">
-					<li><a href="" class="button" onclick="return false">Databricks</a></li>
-					<li><a href="" class="button" onclick="return false">GCP Vertex AI</a></li>
-					<li><a href="" class="button" onclick="return false">Amazon SageMaker</a></li>
-					<li><a href="" class="button" onclick="return false">Airflow</a></li>
-				</ul>
-			<h3>Other</h3>
-				<ul class="actions">
-					<li><a href="" class="button" onclick="return false">PyCharm</a></li>
-					<li><a href="" class="button" onclick="return false">Github</a></li>
-					<li><a href="" class="button" onclick="return false">Bitbucket</a></li>
-					<li><a href="" class="button" onclick="return false">Bamboo</a></li>
-					<li><a href="" class="button" onclick="return false">OpenAI</a></li>
-				</ul>
-				<ul class="actions">
-					<li><a href="" class="button" onclick="return false">Docker</a></li>
-					<li><a href="" class="button" onclick="return false">Jenkins</a></li>
-				</ul>
-
-			</header>
-			<hr />
-
-			<header>
-			<h3>Paper Publications</h3>
-				<p style="font-size: medium"><b>Temporal Analysis and Prediction of Mithi River using Remote Sensing and Machine Learning</b><br />Conference - ICCSDF, 2021     <a href="https://link.springer.com/chapter/10.1007/978-981-16-3961-6_41"; target="_blank"; style="color: darkblue">(Abstract)</a></p>
-				<p><b>Evaluation and Transformation Analysis of the Mithi River</b><br />Conference - IEEE-CCGE, 2021    <a href="https://link.springer.com/chapter/10.1007/978-981-16-3961-6_41"; target="_blank"; style="color: darkblue">(Abstract)</a></p>
-
-			</header>
-		<hr/>
-			<header>
-				<h3>Resume</h3>
-				<ul class="actions">
-					<li><a href="https://drive.google.com/file/d/1zM7aaeS_bDE6LUnsqH3pmspmIV6pshti/view?usp=sharing" class="button primary">View Resume</a></li>
-					<li><a href="https://drive.google.com/uc?export=download&id=1zM7aaeS_bDE6LUnsqH3pmspmIV6pshti" class="button" download>Download Resume</a></li>
-				</ul>
-			</header>
-			<hr />
-
-	<!-- Copyright -->
-	<footer>
-		<h6>Copyright Information</h6>
-		<p style="font-size: small">The template used is a modification of <a href="https://html5up.net/massively"; target="_blank"; style="color: darkblue">Massively by HTML5.</a> Portfolio's source code can be found <a href="#"; target="_blank"; style="color: darkblue">here.</a></p>
-
-	</footer>
-		</section>
-	</div>
-
-<!-- Scripts -->
-<script src="assets/js/jquery.min.js"></script>
-<script src="assets/js/jquery.scrollex.min.js"></script>
-<script src="assets/js/jquery.scrolly.min.js"></script>
-<script src="assets/js/browser.min.js"></script>
-<script src="assets/js/breakpoints.min.js"></script>
-<script src="assets/js/util.js"></script>
-<script src="assets/js/main.js"></script>
-
+<footer><div class="wrap">© Shrishti Karkera</div></footer>
+<script>
+(function(){var T=[{t:'Hi',p:.97,c:[['Hi',.97],['Hello',.02],['Hey',.01]]},{t:',',p:.91,c:[[',',.91],['!',.06],['.',.03]]},{t:'I’m',sp:1,p:.88,c:[['I’m',.88],['I am',.08],['this',.04]]},{t:'Shrishti',sp:1,p:.42,c:[['Shrishti',.42],['an',.24],['a',.17],['here',.11]]}];
+var h=document.getElementById('tok'),b=document.getElementById('cands'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches,rest=document.querySelectorAll('.hero p,.hero .btns');
+function show(i){b.innerHTML='<div class="lab">next token</div>'+T[i].c.map(function(r,k){return '<div class="row'+(k?'':' top')+'"><span>'+r[0]+'</span><i style="width:'+Math.round(r[1]*100)+'%"></i><b>'+r[1].toFixed(2).slice(1)+'</b></div>'}).join('');b.classList.add('on')}
+function hide(){b.classList.remove('on')}
+function chip(i){var s=T[i],e=document.createElement('span');e.className='t'+(s.sp?' sp':'');e.style.setProperty('--p',s.p);e.innerHTML=s.t+'<small>'+s.p.toFixed(2).slice(1)+'</small>';e.onmouseenter=function(){show(i)};e.onmouseleave=hide;h.appendChild(e)}
+h.textContent='';
+if(rm){T.forEach(function(_,i){chip(i)});document.documentElement.classList.add('ready');return}
+rest.forEach(function(n){n.classList.add('pre')});
+var i=0;(function step(){if(i>=T.length){hide();rest.forEach(function(n){n.classList.remove('pre')});document.documentElement.classList.add('ready');return}
+show(i);setTimeout(function(){chip(i);i++;setTimeout(step,250)},800)})()})();
+</script>
+<script>
+document.getElementById('theme').addEventListener('click',function(){var d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;document.querySelector('meta[name=theme-color]').content=n==='dark'?'#0c111b':'#f6f7fb';try{localStorage.setItem('theme',n)}catch(e){}});
+</script>
+<script>
+(function(){var c=document.createElement('canvas'),d=document.documentElement;c.id='mb';c.setAttribute('aria-hidden','true');document.body.prepend(c);
+var x=c.getContext('2d'),w,h,img,S,busy=false,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function hex(v){v=v.trim().replace('#','');return[0,2,4].map(function(i){return parseInt(v.substr(i,2),16)})}
+function prog(){var m=d.scrollHeight-innerHeight;return rm||m<=0?.35:Math.min(1,Math.max(0,scrollY/m))}
+function draw(){busy=false;var p=prog(),cs=getComputedStyle(d),A=hex(cs.getPropertyValue('--accent')),B=hex(cs.getPropertyValue('--a2')),
+vw=3.2*Math.pow(.003/3.2,p),u=vw/w,cx=-.6+(-.743644+.6)*p,cy=.131826*p,N=80+Math.round(120*p),o=img.data,k=0;
+for(var j=0;j<h;j++){var im=cy+(j-h/2)*u;for(var i=0;i<w;i++){var re=cx+(i-w/2)*u,zr=0,zi=0,r2=0,n=0;
+while(n<N&&r2<256){var t=zr*zr-zi*zi+re;zi=2*zr*zi+im;zr=t;r2=zr*zr+zi*zi;n++}
+if(n>=N){o[k+3]=0}else{var sn=n+1-Math.log(Math.log(r2)/2)/Math.LN2,m=(Math.sin(sn*.18)+1)/2,a=Math.min(1,sn/N*3);
+o[k]=A[0]+(B[0]-A[0])*m;o[k+1]=A[1]+(B[1]-A[1])*m;o[k+2]=A[2]+(B[2]-A[2])*m;o[k+3]=255*a}k+=4}}
+x.putImageData(img,0,0)}
+function size(){S=Math.max(4,Math.ceil(innerWidth/360));w=Math.ceil(innerWidth/S);h=Math.ceil(innerHeight/S);c.width=w;c.height=h;img=x.createImageData(w,h);draw()}
+function queue(){if(!busy){busy=true;requestAnimationFrame(draw)}}
+size();addEventListener('resize',size);if(!rm)addEventListener('scroll',queue,{passive:true});
+new MutationObserver(queue).observe(d,{attributes:true,attributeFilter:['data-theme']});
+setTimeout(function(){d.classList.add('ready')},7000)})();
+</script>
+<script>
+(function(){var g=document.getElementById('seg'),B=g.querySelectorAll('button');
+function pick(i){g.dataset.i=i;B.forEach(function(b,k){b.setAttribute('aria-selected',k==i);b.tabIndex=k==i?0:-1;document.getElementById('p'+k).hidden=k!=i})}
+B.forEach(function(b,k){b.addEventListener('click',function(){pick(k)});b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=1-k;pick(n);B[n].focus()}})})})();
+</script>
+<script>
+(function(){var sec=document.getElementById('projects'),src=[].slice.call(sec.querySelectorAll('.grid .proj'));if(src.length<4)return;
+var W=1000,H=W/Math.SQRT2,P=[],R=[],r={x:0,y:0,w:W,h:H};
+src.forEach(function(a,i){var p,q;if(i==src.length-1){p=r;q=null}else if(r.w>=r.h){var hw=r.w/2;p={x:r.x,y:r.y,w:hw,h:r.h};q={x:r.x+hw,y:r.y,w:hw,h:r.h}}else{var hh=r.h/2;p={x:r.x,y:r.y,w:r.w,h:hh};q={x:r.x,y:r.y+hh,w:r.w,h:hh}}P.push(p);R.push(q);r=q});
+var F=[{x:0,y:0,w:W,h:H},R[1],R[3]].filter(Boolean),L=0,T=[],hits=[];
+var zv=document.createElement('div');zv.className='zv';var wd=document.createElement('div');wd.className='world';
+src.forEach(function(a,i){var p=P[i],m=Math.min(p.w,p.h),t=document.createElement('div'),l=a.querySelector('.gh');t.className='tile';
+t.style.cssText='left:'+p.x+'px;top:'+p.y+'px;width:'+p.w+'px;height:'+p.h+'px;--m:'+m+';border-width:'+Math.max(.5,m*.0035)+'px;padding:'+m*.07+'px';
+t.innerHTML='<div class="c"><h3>'+a.querySelector('h3').innerHTML+'</h3><p>'+a.querySelector('p').innerHTML+'</p>'+(l?'<a class="gh" href="'+l.href+'" target="_blank" rel="noopener">GitHub</a>':'')+'</div>';wd.appendChild(t);T.push(t)});
+for(var k=0;k<F.length-1;k++)(function(k){var f=F[k+1],h=document.createElement('button');h.type='button';h.className='hit';h.setAttribute('aria-label','Zoom in to see more projects');
+h.style.cssText='left:'+f.x+'px;top:'+f.y+'px;width:'+f.w+'px;height:'+f.h+'px;--m:'+Math.min(f.w,f.h);h.textContent='+ Zoom in';h.onclick=function(){go(k+1)};wd.appendChild(h);hits.push(h)})(k);
+var zo=document.createElement('button');zo.type='button';zo.className='zo';zo.textContent='Zoom out';zo.onclick=function(){go(L-1)};
+zv.appendChild(wd);zv.appendChild(zo);zv.addEventListener('keydown',function(e){if(e.key==='Escape'&&L)go(L-1)});
+function cam(){var cw=zv.clientWidth,ch=zv.clientHeight,f=F[L],s=Math.min(cw/f.w,ch/f.h);wd.style.transform='translate('+((cw-f.w*s)/2-f.x*s)+'px,'+((ch-f.h*s)/2-f.y*s)+'px) scale('+s+')'}
+function go(l){L=l;T.forEach(function(t,i){t.classList.toggle('rev',Math.min(2,i>>1)<=L)});hits.forEach(function(h,k){h.hidden=k!=L});zo.hidden=!L;cam()}
+var g=sec.querySelector('.grid');g.parentNode.insertBefore(zv,g.nextSibling);sec.classList.add('has-zv');
+go(0);addEventListener('resize',cam);requestAnimationFrame(function(){requestAnimationFrame(function(){zv.classList.add('on')})})})();
+</script>
 </body>
 </html>
-
-
-<!--IGNORREEEEEE-->
-
-
-
-
-
-
-
-<!--<!DOCTYPE HTML>-->
-<!--&lt;!&ndash;-->
-<!--	Massively by HTML5 UP-->
-<!--	html5up.net | @ajlkn-->
-<!--	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)-->
-<!--&ndash;&gt;-->
-<!--&lt;!&ndash;<html xmlns="http://www.w3.org/1999/html">&ndash;&gt;-->
-<!--<html>-->
-<!--<head>-->
-<!--	<title>Elements Reference - Massively by HTML5 UP</title>-->
-<!--	<meta charset="utf-8" />-->
-<!--	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />-->
-<!--	<link rel="stylesheet" href="assets/css/main.css" />-->
-<!--	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>-->
-<!--</head>-->
-<!--	<body class="is-preload">-->
-
-<!--		&lt;!&ndash; Wrapper &ndash;&gt;-->
-<!--			<div id="wrapper" class="fade-in">-->
-
-<!--				&lt;!&ndash; Intro &ndash;&gt;-->
-<!--					<div id="intro">-->
-<!--						<h1>Hi, I'm Shrishti</h1>-->
-<!--						<p>Welcome to my portfolio.<br />-->
-<!--							This website reflects my enthusiasm for Artificial Intelligence and my momentum within the field.</p>-->
-<!--						<ul class="actions">-->
-<!--							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>-->
-<!--						</ul>-->
-<!--					</div>-->
-
-<!--				&lt;!&ndash; Header &ndash;&gt;-->
-<!--					<header id="header">-->
-<!--						<a href="index.html" class="logo">Scroll up</a>-->
-<!--					</header>-->
-
-<!--				&lt;!&ndash; Nav &ndash;&gt;-->
-<!--					<nav id="nav">-->
-<!--						<ul class="links">-->
-<!--							<li class="active"><a href="index.html">Portfolio</a></li>-->
-<!--							<li><a href="contact.html">Generic Page</a></li>-->
-<!--							<li><a href="elements.html">Elements Reference</a></li>-->
-<!--						</ul>-->
-<!--						<ul class="icons">-->
-<!--							<li><a href="#" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>-->
-<!--							<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>-->
-<!--						</ul>-->
-<!--					</nav>-->
-
-<!--				&lt;!&ndash; Main &ndash;&gt;-->
-<!--					<div id="main">-->
-
-
-
-<!--						<h3>Introduction</h3>-->
-<!--						<p><span class="image left"><img src="images/pic01.jpg" alt="" /></span>I am currently pursuing my Masters in Computer Science and Engineering with a focus in Artificial Intelligence, encompassing a broad spectrum of relevant courses such as NLP, Computational Linguistics, Machine Learning, Distributed Systems, Operating Systems, and Analysis of Algorithms. <br />Exposure to Machine Learning and Computer Vision during my undergraduate years prompted me to delve into the field further. Subsequently, I dedicated 1.5 years post-Bachelors to gaining practical experience in these areas.</p>-->
-<!--						<h2>Work Experience</h2>-->
-<!--						<h3>Machine Learning Engineer, Quantiphi</h3>-->
-<!--							<ul>-->
-<!--						<li>I engaged in designing a Deep Learning based solution for Network Auto Fault Intrusion Detection and increased the recall score by 5.3% (0.9990) to diagnose cyber attacks. By experimenting with bagging and boosting algorithms like Random Forest, XGBoost and more, I was able to orchestrate and deploy the model using Docker.</li>-->
-<!--						<li>I also worked with Unified Object Detection and Tracking utilizing IVA framework by engineering an MLOps pipeline in integration with MLFlow and GCP Vertex AI for object detection and tracking use cases like number plate recognition and face mask detection leveraging different flavors of YOLO, FairMOT, and BYTEtrack.</li>-->
-<!--							</ul>-->
-<!--						<h3>Associate Data Engineer Intern, Thrivent</h3>-->
-<!--							<ul>-->
-<!--						<li>Querying and Summarization with LangChain - Created Document Summarization and Information Retrieval services tailored to handle patients’ medical history with a BERTScore of 0.93 and 0.92, respectively, and deployed the LangChain pipeline with MLFlow</li>-->
-<!--						<li>Statistical Data-Pipeline using Airflow - Built model scoring scripts and orchestrated a data-pipeline to generate Basedata and Data-drift statistics for Propensity to Buy (PTB) models using DataBricks and orchestrated the pipeline with AWS managed Airflow</li>-->
-<!--							</ul>-->
-<!--						<h2>Research Work</h2>-->
-<!--						<h3>Supervised Research, University at Buffalo</h3>-->
-<!--						<ul>-->
-<!--						<li>In my capacity as a Machine Learning Engineer, I actively participated in research under the supervision of Dr. Jinjun Xiong. Throughout this engagement, I explored the correlation between the efficacy of object detection and tracking models and the resolution of the microcontroller camera and processing. My primary emphasis was on TinyML models, including YOLObile and FOMO.</li>-->
-<!--						<li>Exposure to Machine Learning and Computer Vision during my undergraduate years prompted me to delve into the field further. Subsequently, I dedicated 1.5 years post-Bachelors to gaining practical experience in these areas.</li>-->
-<!--						</ul>-->
-<!--						<h3>Undergraduate Project, University of Mumbai</h3>-->
-<!--						<ul>-->
-<!--							<li>Point 1</li>-->
-<!--							<li>Point 2</li>-->
-<!--						</ul>-->
-<!--						<h3>Skills</h3>-->
-<!--						<h4>Programming Languages</h4>-->
-<!--						<p>Python, Java, SQL, C, Go, Octave, R, Prologue, HTML</p>-->
-<!--						<h4>Frameworks</h4>-->
-<!--						<p>Pyspark, TensorFlow, Keras, PyTorch, LangChain, Databricks, GCP VertexAI, Amazon SageMaker, Airflow</p>-->
-<!--						<h4>Other</h4>-->
-<!--						<p>PyCharm, Github, Bitbucket, Bamboo, OpenAI, Docker, Jenkins</p>-->
-
-
-
-<!--				&lt;!&ndash; Footer &ndash;&gt;-->
-<!--						<h3 align="center">Contact me</h3>-->
-<!--					<footer id="footer">-->
-<!--						<section>-->
-<!--							<form method="post" action="#">-->
-<!--								<div class="fields">-->
-<!--									<div class="field">-->
-<!--										<label for="name">Name</label>-->
-<!--										<input type="text" name="name" id="name" />-->
-<!--									</div>-->
-<!--									<div class="field">-->
-<!--										<label for="email">Email</label>-->
-<!--										<input type="text" name="email" id="email" />-->
-<!--									</div>-->
-<!--									<div class="field">-->
-<!--										<label for="message">Message</label>-->
-<!--										<textarea name="message" id="message" rows="3"></textarea>-->
-<!--									</div>-->
-<!--								</div>-->
-<!--								<ul class="actions">-->
-<!--									<li><input type="submit" value="Send Message" /></li>-->
-<!--								</ul>-->
-<!--							</form>-->
-<!--						</section>-->
-<!--						<section class="split contact">-->
-<!--&lt;!&ndash;							<section class="alt">&ndash;&gt;-->
-<!--&lt;!&ndash;								<h3>Address</h3>&ndash;&gt;-->
-<!--&lt;!&ndash;								<p>1234 Somewhere Road #87257<br />&ndash;&gt;-->
-<!--&lt;!&ndash;								Nashville, TN 00000-0000</p>&ndash;&gt;-->
-<!--&lt;!&ndash;							</section>&ndash;&gt;-->
-<!--							<section>-->
-<!--								<h3>Phone</h3>-->
-<!--								<p><a href="#">(000) 000-0000</a></p>-->
-<!--							</section>-->
-<!--							<section>-->
-<!--								<h3>Email</h3>-->
-<!--								<p><a href="#">info@untitled.tld</a></p>-->
-<!--							</section>-->
-<!--							<section>-->
-<!--								<h3>Social</h3>-->
-<!--								<ul class="icons alt">-->
-<!--									<li><a href="#" class="icon brands alt fa-linkedin"><span class="label">Instagram</span></a></li>-->
-<!--									<li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>-->
-<!--								</ul>-->
-<!--							</section>-->
-<!--						</section>-->
-<!--					</footer>-->
-
-<!--				&lt;!&ndash; Copyright &ndash;&gt;-->
-<!--					<div id="copyright">-->
-<!--						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>-->
-<!--					</div>-->
-
-<!--			</div>-->
-
-
-
-<!--		&lt;!&ndash; Scripts &ndash;&gt;-->
-<!--			<script src="assets/js/jquery.min.js"></script>-->
-<!--			<script src="assets/js/jquery.scrollex.min.js"></script>-->
-<!--			<script src="assets/js/jquery.scrolly.min.js"></script>-->
-<!--			<script src="assets/js/browser.min.js"></script>-->
-<!--			<script src="assets/js/breakpoints.min.js"></script>-->
-<!--			<script src="assets/js/util.js"></script>-->
-<!--			<script src="assets/js/main.js"></script>-->
-
-<!--	</body>-->
-<!--</html>-->
