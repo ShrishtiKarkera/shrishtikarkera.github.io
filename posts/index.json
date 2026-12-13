@@ -1,0 +1,8 @@
+[
+  {
+    "slug": "2026-12-13-from-crutch-to-cage",
+    "title": "From Crutch to Cage: How Much Harness Does Your Agent Actually Need?",
+    "date": "2026-12-13",
+    "summary": "A minimal agent harness (one bash tool, a ~200-word prompt) beat each frontier model's own first-party harness at about half the cost, but flipped for weaker models. Scaffolding is a per-model decision."
+  }
+]
