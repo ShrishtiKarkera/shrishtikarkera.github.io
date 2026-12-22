@@ -112,6 +112,6 @@ up.onclick=function(){go(k-1)};dn.onclick=function(){go(k+1)};
 pl.addEventListener('click',function(e){var b=e.target.closest('.rb');if(!b)return;var o=b.closest('.pr').classList.toggle('open');b.setAttribute('aria-expanded',o);setTimeout(upd,400)});
 addEventListener('resize',upd);upd()})();
 </script>
-<script>(function(){var mq=matchMedia('(max-width:640px)');document.querySelectorAll('#research .proj p').forEach(function(t){var b=document.createElement('button');b.className='more';b.type='button';t.after(b);function set(open){t.classList.toggle('clip',!open);b.textContent=open?'Show less':'Read more';b.setAttribute('aria-expanded',open)}function sync(){b.hidden=!mq.matches;set(!mq.matches)}b.onclick=function(){set(t.classList.contains('clip'))};mq.addEventListener('change',sync);sync()})})();</script>
+<script>(function(){document.querySelectorAll('#research .proj p').forEach(function(t){var b=document.createElement('button');b.className='more';b.type='button';t.after(b);function set(open){t.classList.toggle('clip',!open);b.textContent=open?'Show less':'Read more';b.setAttribute('aria-expanded',open)}b.onclick=function(){set(t.classList.contains('clip'))};set(false)})})();</script>
 </body>
 </html>
