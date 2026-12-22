@@ -17,6 +17,18 @@
 <style>
 .bh{padding:72px 0 24px}.bh h1{font-size:clamp(1.8rem,3.8vw,2.5rem);letter-spacing:-.03em;line-height:1.08;margin:0 0 12px}.bh p{color:var(--muted);margin:0}
 main.wrap{padding-top:16px;padding-bottom:64px}
+details.card{padding:0}
+summary{position:relative;display:block;padding:14px 52px 14px 20px;border-radius:var(--r);cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:22px;top:50%;width:9px;height:9px;margin-top:-7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:rotate(-135deg);margin-top:-2px}
+summary:hover:after{border-color:var(--accent)}
+summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+summary .when{margin-bottom:0}
+summary h3 a{color:var(--accent)}summary h3 a:hover{text-decoration:underline}
+.dt{padding:2px 20px 18px}
+@media(max-width:640px){summary{padding:12px 42px 12px 16px}summary:after{right:18px}.dt{padding:0 16px 14px}}
+@media(prefers-reduced-motion:reduce){summary:after{transition:none}}
 </style>
 </head>
 <body>
@@ -31,8 +43,8 @@ main.wrap{padding-top:16px;padding-bottom:64px}
 <main class="wrap">
 <div class="seg" id="seg" data-i="0" role="tablist" aria-label="Show experience or education"><span class="pill"></span><button type="button" role="tab" id="t0" aria-selected="true" aria-controls="p0">Experience</button><button type="button" role="tab" id="t1" aria-selected="false" aria-controls="p1" tabindex="-1">Education</button></div>
 <div class="tl" id="p0" role="tabpanel" aria-labelledby="t0">
-<div class="job"><div class="logo"><img src="images/logo-trulogik.png" alt="Trulogik"></div><div class="card">
-<h3><a href="https://trulogik.com" target="_blank" rel="noopener">Senior Machine Learning Engineer, Trulogik Inc</a></h3><div class="when">Oct 2025 – Present</div>
+<div class="job"><div class="logo"><img src="images/logo-trulogik.png" alt="Trulogik"></div><details class="card"><summary><h3>Senior Machine Learning Engineer, <a href="https://trulogik.com" target="_blank" rel="noopener">Trulogik Inc</a></h3><div class="when">Oct 2025 – Present</div></summary>
+<div class="dt">
 <p>Azure AI Search, SFT, FastEmbed, LangGraph, LangChain, MLflow, GEPA, RLHF, RAG</p>
 <h4>Rx Inspector Utility Management</h4>
 <ul>
@@ -41,26 +53,26 @@ main.wrap{padding-top:16px;padding-bottom:64px}
 <li>RxRetrieve: Engineered a 2-stage retriever to reconstruct longitudinal clinical histories from chart notes, optimizing RRF-based retrieval with a cross-encoder re-ranker achieving 94% Recall@50 and a 28% NDCG@10 lift over a single stage baseline</li>
 <li>RxDelta: Spearheaded a VLM-powered agentic pipeline utilizing SFT and DPO-based alignment to fine-tune, and normalize complex medical policies into schema-validated rulesets, achieving 99% coverage and 98% decision accuracy across 400+ policies</li>
 <li>Deployed a post-hoc reward-driven agentic loop to automatically detect, parse, and diff coverage alignment with reranking, and semantic diffing to generate change logs, reducing review effort from ~20 to ~3 hours per policy</li>
-</ul></div></div>
+</ul></div></details></div>
 
-<div class="job"><div class="logo"><img src="images/logo-canonical.png" alt="Canonical"></div><div class="card">
-<h3><a href="https://canonical.com" target="_blank" rel="noopener">Cloud and AI Field Engineer, Canonical USA Inc</a></h3><div class="when">May 2024 – Sep 2025</div>
+<div class="job"><div class="logo"><img src="images/logo-canonical.png" alt="Canonical"></div><details class="card"><summary><h3>Cloud and AI Field Engineer, <a href="https://canonical.com" target="_blank" rel="noopener">Canonical USA Inc</a></h3><div class="when">May 2024 – Sep 2025</div></summary>
+<div class="dt">
 <h4 style="margin-top:0">Open Source contributions - Kubeflow, Microk8s, COS</h4>
 <ul>
 <li>Built an intelligent immersive platform on Kubeflow executing VAD, embedding-based speaker diarization, and NVIDIA NIMs-accelerated Mistral generation for low-latency summarization, exporting cloud-synced actionable insights while achieving 96% transcription accuracy and a 90% diarization score.</li>
 <li>Pioneered an NDVI/EVI-based spatiotemporal remote sensing pipeline using Sentinel-2 multispectral imagery, extracting vegetation indices and temporal phenology features to classify tree species over 50K square kms of forested regions using Temporal Fusion / Swin Transformers and deep learning based sequence architecture</li>
-</ul></div></div>
+</ul></div></details></div>
 
-<div class="job"><div class="logo"><img src="images/logo-thrivent.png" alt="Thrivent"></div><div class="card">
-<h3><a href="https://www.thrivent.com" target="_blank" rel="noopener">Machine Learning Intern, Thrivent</a></h3><div class="when">May 2023 – Aug 2023</div>
+<div class="job"><div class="logo"><img src="images/logo-thrivent.png" alt="Thrivent"></div><details class="card"><summary><h3>Machine Learning Intern, <a href="https://www.thrivent.com" target="_blank" rel="noopener">Thrivent</a></h3><div class="when">May 2023 – Aug 2023</div></summary>
+<div class="dt">
 <ul>
 <li>Created document summarization and information retrieval services tailored to query medical documents with ChromaDB and LangChain using Dolly 2.0 12b with an average BERTScore of 0.93</li>
 <li>Built model scoring scripts for generating data-drift and concept-drift statistics to monitor mutual fund propensity using DataBricks and orchestrated it with AWS managed Airflow to reduce potential financial losses by preventing erroneous model</li>
 <li>Operationalized the monitoring framework in production using Bamboo, Airflow and Bitbucket, ensuring seamless deployment and integration within the existing system which also notifies stakeholders about mis-classification and performance issues</li>
-</ul></div></div>
+</ul></div></details></div>
 
-<div class="job"><div class="logo"><img src="images/logo-quantiphi.png" alt="Quantiphi"></div><div class="card">
-<h3><a href="https://www.quantiphi.com" target="_blank" rel="noopener">Machine Learning Engineer, Quantiphi</a></h3><div class="when">Feb 2021 – Jun 2022</div>
+<div class="job"><div class="logo"><img src="images/logo-quantiphi.png" alt="Quantiphi"></div><details class="card"><summary><h3>Machine Learning Engineer, <a href="https://www.quantiphi.com" target="_blank" rel="noopener">Quantiphi</a></h3><div class="when">Feb 2021 – Jun 2022</div></summary>
+<div class="dt">
 <h4 style="margin-top:0">Unified Ride Safety System with IVA (Intelligent Video Analytics) framework</h4>
 <ul>
 <li>Engineered BYTEtrack based real time object detection and tracking system to track riders’ actions at adventure park rides to enhance safety with a precision rate of 0.9534 and mitigate the risk of injuries</li>
@@ -72,7 +84,7 @@ main.wrap{padding-top:16px;padding-bottom:64px}
 <li>Devised network anomaly detection system using XGBoost algorithm to diagnose 26 specific cyber attacks</li>
 <li>Explored on-site benchmarked network dataset and experimented with different bagging and boosting algorithms like Random Forest and XGBoost comprehensively and achieved 5.3% improved recall score of 0.976</li>
 <li>Mitigated the risk of downtime and data loss by streamlining real time alerts on-premise to responsible stakeholders</li>
-</ul></div></div>
+</ul></div></details></div>
 </div>
 <div class="tl" id="p1" role="tabpanel" aria-labelledby="t1" hidden>
 <div class="job"><div class="logo full"><img src="images/logo-ub.png" alt="University at Buffalo"></div><div class="card">
