@@ -18,14 +18,15 @@
 .bh{padding:72px 0 24px}.bh h1{font-size:clamp(1.8rem,3.8vw,2.5rem);letter-spacing:-.03em;line-height:1.05;margin:0 0 12px}.bh p{color:var(--muted);margin:0}
 .feed{max-width:720px;margin:0 auto 24px}
 .mo{position:sticky;top:60px;z-index:2;margin:28px 0 0;padding:10px 0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.post{padding:28px 0;border-bottom:1px solid var(--line);scroll-margin-top:110px}
-.th{display:block;margin:0 0 16px}.th img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.post{display:flex;align-items:center;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);scroll-margin-top:110px}
+.th{flex:0 0 180px}.th img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line)}.tx{flex:1;min-width:0}
 .post time{font-size:13px;color:var(--muted);font-weight:500}
-.post h2{font-size:1.2rem;line-height:1.25;letter-spacing:-.02em;margin:6px 0 8px}
+.post h2{font-size:1.05rem;line-height:1.3;letter-spacing:-.015em;margin:2px 0 6px}.post h2:after{display:none}
 .post .sm{margin:0 0 12px;color:var(--muted)}
 .post h2 a{color:inherit;text-decoration:none}.post h2 a:hover{color:var(--accent)}
 .rd{text-decoration:none;font:inherit;font-weight:600;font-size:14px;color:var(--accent);background:none;border:0;padding:0;cursor:pointer}
 .rd:hover{text-decoration:underline}.rd:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:560px){.post{gap:14px}.th{flex-basis:112px}.post h2{font-size:.95rem}}
 nav ul a[aria-current]{color:var(--ink);background:var(--soft)}
 .empty{padding:48px 0;color:var(--muted)}
 #more{display:block;margin:12px auto 0}#more[hidden]{display:none}
@@ -52,7 +53,7 @@ function render(){var last=all[shown-1]&&all[shown-1].date.slice(0,7);
 all.slice(shown,shown+N).forEach(function(p){var ym=p.date.slice(0,7);
 if(ym!==last){var h=document.createElement('h3');h.className='mo';var q=ym.split('-');h.textContent=MO[+q[1]-1]+' '+q[0];feed.appendChild(h);last=ym}
 var u=p.url||'post.html?p='+encodeURIComponent(p.slug),x=p.url?' target="_blank" rel="noopener"':'',a=document.createElement('article');a.className='post';
-a.innerHTML=(p.image?'<a class="th" href="'+esc(u)+'"'+x+' tabindex="-1" aria-hidden="true"><img src="'+esc(p.image)+'" alt=""></a>':'')+'<time datetime="'+p.date+'">'+fmt(p.date)+'</time><h2><a href="'+esc(u)+'"'+x+'>'+esc(p.title)+'</a></h2>'+(p.summary&&!p.url?'<p class="sm">'+esc(p.summary)+'</p>':'')+'<a class="rd" href="'+esc(u)+'"'+x+'>'+(p.url?'Read on Medium':'Read post')+' &rarr;</a>';
+a.innerHTML=(p.image?'<a class="th" href="'+esc(u)+'"'+x+' tabindex="-1" aria-hidden="true"><img src="'+esc(p.image)+'" alt="" loading="lazy"></a>':'')+'<div class="tx"><time datetime="'+p.date+'">'+fmt(p.date)+'</time><h2><a href="'+esc(u)+'"'+x+'>'+esc(p.title)+'</a></h2>'+(p.summary&&!p.url?'<p class="sm">'+esc(p.summary)+'</p>':'')+'<a class="rd" href="'+esc(u)+'"'+x+'>'+(p.url?'Read on Medium':'Read post')+' &rarr;</a></div>';
 feed.appendChild(a)});
 shown=Math.min(all.length,shown+N);more.hidden=shown>=all.length}
 more.onclick=render;
