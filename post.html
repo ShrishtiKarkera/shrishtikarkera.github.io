@@ -57,7 +57,7 @@ function fail(){$('t').textContent='Post not found';$('b').innerHTML='<p>We coul
 if(!/^[\w-]+$/.test(slug))return fail();
 fetch('posts/index.json').then(function(r){return r.json()}).then(function(j){
 j.sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0});
-var i=j.findIndex(function(p){return p.slug===slug});if(i<0)return fail();var p=j[i];
+var i=j.findIndex(function(p){return p.slug===slug});if(i<0)return fail();var p=j[i];if(p.url){location.replace(p.url);return}
 document.title=p.title+' | Shrishti Karkera';$('t').textContent=p.title;$('d').textContent=fmt(p.date);$('d').setAttribute('datetime',p.date);
 var dm=document.querySelector('meta[name=description]');if(p.summary&&dm)dm.content=p.summary;
 var nw=j[i-1],ol=j[i+1],h='';

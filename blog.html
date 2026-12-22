@@ -19,6 +19,7 @@
 .feed{max-width:720px;margin:0 auto 24px}
 .mo{position:sticky;top:60px;z-index:2;margin:28px 0 0;padding:10px 0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .post{padding:28px 0;border-bottom:1px solid var(--line);scroll-margin-top:110px}
+.th{display:block;margin:0 0 16px}.th img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .post time{font-size:13px;color:var(--muted);font-weight:500}
 .post h2{font-size:1.2rem;line-height:1.25;letter-spacing:-.02em;margin:6px 0 8px}
 .post .sm{margin:0 0 12px;color:var(--muted)}
@@ -50,8 +51,8 @@ if(/^#\d{4}-/.test(location.hash))location.replace('post.html?p='+encodeURICompo
 function render(){var last=all[shown-1]&&all[shown-1].date.slice(0,7);
 all.slice(shown,shown+N).forEach(function(p){var ym=p.date.slice(0,7);
 if(ym!==last){var h=document.createElement('h3');h.className='mo';var q=ym.split('-');h.textContent=MO[+q[1]-1]+' '+q[0];feed.appendChild(h);last=ym}
-var u='post.html?p='+encodeURIComponent(p.slug),a=document.createElement('article');a.className='post';
-a.innerHTML='<time datetime="'+p.date+'">'+fmt(p.date)+'</time><h2><a href="'+u+'">'+esc(p.title)+'</a></h2>'+(p.summary?'<p class="sm">'+esc(p.summary)+'</p>':'')+'<a class="rd" href="'+u+'">Read post &rarr;</a>';
+var u=p.url||'post.html?p='+encodeURIComponent(p.slug),x=p.url?' target="_blank" rel="noopener"':'',a=document.createElement('article');a.className='post';
+a.innerHTML=(p.image?'<a class="th" href="'+esc(u)+'"'+x+' tabindex="-1" aria-hidden="true"><img src="'+esc(p.image)+'" alt=""></a>':'')+'<time datetime="'+p.date+'">'+fmt(p.date)+'</time><h2><a href="'+esc(u)+'"'+x+'>'+esc(p.title)+'</a></h2>'+(p.summary&&!p.url?'<p class="sm">'+esc(p.summary)+'</p>':'')+'<a class="rd" href="'+esc(u)+'"'+x+'>'+(p.url?'Read on Medium':'Read post')+' &rarr;</a>';
 feed.appendChild(a)});
 shown=Math.min(all.length,shown+N);more.hidden=shown>=all.length}
 more.onclick=render;
